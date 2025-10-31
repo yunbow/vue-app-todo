@@ -1,0 +1,57 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Dependency directories
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+build/
+
+# Local environment files
+.env.local
+.env.*.local
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Vite cache
+vite.config.timestamp-*
+.vite/
+
+# Optional: test coverage
+coverage/
+
+# Optional: eslint cache
+.eslintcache
+
+# Optional: stylelint cache
+.stylelintcache
+
+# Optional: local development server state
+*.local
+
+# Optional: lock files (if using only one package manager)
+# Uncomment one of the following if you want to ignore lock files
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
